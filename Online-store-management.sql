@@ -1,3 +1,9 @@
+-- Online Store Management System (SQL Project)
+-- Author: Abha Soni
+-- Description: Relational database design and sales analysis
+
+
+
 CREATE DATABASE ONLINE_STORE_MANAGEMENT_SYSTEM_SQL ;
 GO
 
@@ -103,3 +109,4 @@ SELECT
 FROM Orders o
 JOIN Products p ON o.product_id = p.product_id
 GROUP BY order_date;
+
